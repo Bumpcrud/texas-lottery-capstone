@@ -1,7 +1,7 @@
 
 # Modeling Geographic and Temporal Patterns in Texas Lottery Sales
 
-**Author:** Christopher Gilbert  
+**Author:** Chris Gilbert  
 **University:** University of Wisconsin - Green Bay  
 **Program:** Master of Science in Data Science  
 **Course:** DS 785 Capstone Project  
