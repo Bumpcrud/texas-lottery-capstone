@@ -6,6 +6,12 @@ date and financial fields, profiles the source data, creates summary
 outputs, and aggregates the raw retailer/game records to the proposed
 County x Month x Game Category analytical grain.
 """
+# AI Use Acknowledgment:
+# ChatGPT (OpenAI) was used as an assistive resource for
+# troubleshooting and exploring different coding approaches. 
+# I built and executed all code, reviewed the analytical outputs,
+# and made the final data processing and methodological decisions without AI assitance.
+# https://chatgpt.com/
 
 from pathlib import Path
 import polars as pl
