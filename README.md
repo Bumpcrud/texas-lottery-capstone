@@ -98,5 +98,5 @@ The project demonstrated the potential of predictive modeling to support expecte
 
 ## AI Use
 
-Documentation regarding the use of generative AI is available in [AI_USE.md](AI_USE.md). Additional acknowledgments are included within the relevant Python scripts.
+Documentation regarding the use of AI is available in [AI_USE.md](AI_USE.md). Additional acknowledgments are included within the relevant Python scripts.
 
