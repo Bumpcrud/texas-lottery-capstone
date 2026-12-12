@@ -10,7 +10,7 @@ County x Month x Game Category analytical grain.
 # ChatGPT (OpenAI) was used as an assistive resource for
 # troubleshooting and exploring different coding approaches. 
 # I built and executed all code, reviewed the analytical outputs,
-# and made the final data processing and methodological decisions without AI assitance.
+# and made the final data processing and methodological decisions.
 # https://chatgpt.com/
 
 from pathlib import Path
