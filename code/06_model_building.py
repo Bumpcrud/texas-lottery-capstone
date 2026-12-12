@@ -26,8 +26,6 @@ from sklearn.preprocessing import OneHotEncoder
 from sklearn.linear_model import LinearRegression
 from sklearn.model_selection import ParameterGrid
 
-# XGBoost will be added once the baseline pipeline is working.
-
 
 # ------------------------------------------------------------
 # Project paths
